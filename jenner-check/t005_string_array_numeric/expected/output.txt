@@ -1,0 +1,18 @@
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     1
+
+                                                  The MEANS Procedure
+
+             Variable    Label           N            Mean         Std Dev         Minimum         Maximum
+             ---------------------------------------------------------------------------------------------
+             id          Candidate id    4       2.5000000       1.2909944       1.0000000       4.0000000
+             marks                       4      80.0000000      21.6024690      50.0000000     100.0000000
+             ---------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     2
+
+                                         Obs    id    name      course    marks
+
+                                          3      3    Pankaj      BI        90
+                                          4      4    Janani      DE       100
+

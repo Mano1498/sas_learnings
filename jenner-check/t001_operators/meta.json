@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_operators",
+  "source_file": "Operators.sas",
+  "source_blob_sha": "56ce7b820b516498a4b0b00345dec0bf9b7fefa9",
+  "source_commit": "876c11b2646d060a46b67864876a3d13e570682b",
+  "notes": "Copy of the script unmodified; inline datalines, no external data; autoexec only caps obs."
+}

@@ -1,0 +1,6 @@
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     1
+
+                                                   Obs    sum    var
+
+                                                    1      55     11
+

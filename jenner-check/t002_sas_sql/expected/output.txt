@@ -1,0 +1,121 @@
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     1
+
+                                          Obs    id    name    mlat    domain
+
+                                           1      1    Mano     10      DS
+                                           2      2    Renu      8      SDE
+
+
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     2
+
+      id      mlat
+------------------
+       1        10
+       2         8
+
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     3
+
+                       Region
+              Vehicle  of
+Manufacturer  type     origin
+-----------------------------
+Make A        Sedan    Asia
+Make A        Sedan    Asia
+Make A        Sedan    Asia
+Make A        Sedan    Asia
+Make A        Sedan    Asia
+Make A        Sports   Asia
+Make A        SUV      Asia
+Make A        Sedan    Asia
+Make A        Sedan    Asia
+Make A        Sports   Asia
+Make A        Sedan    Asia
+Make A        Sedan    Asia
+Make A        Sedan    Asia
+Make A        SUV      Asia
+Make A        Sedan    Asia
+Make A        Sedan    Asia
+Make A        Wagon    Asia
+Make A        Sports   Asia
+Make B        SUV      Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make B        Wagon    Europe
+Make B        Sports   Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make B        Sports   Europe
+Make B        SUV      Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make B        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        SUV      Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Wagon    Europe
+Make C        Sports   Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Sedan    Europe
+Make C        Sports   Europe
+Make C        SUV      Europe
+Make D        Sedan    USA
+Make D        Sedan    USA
+Make D        Wagon    USA
+Make D        Sports   USA
+Make D        SUV      USA
+Make D        Sedan    USA
+Make D        Sedan    USA
+Make D        Sedan    USA
+Make D        Sedan    USA
+Make D        Sedan    USA
+Make D        SUV      USA
+Make D        Sedan    USA
+Make D        Sedan    USA
+Make D        Wagon    USA
+Make D        Sports   USA
+Make D        Sedan    USA
+Make D        Sedan    USA
+Make D        Sedan    USA
+Make E        Sedan    USA
+Make E        Sedan    USA
+Make E        Wagon    USA
+Make E        Sports   USA
+Make E        Sedan    USA
+Make E        Sedan    USA
+Make E        Sedan    USA
+Make E        SUV      USA
+Make E        Sedan    USA
+Make E        Sedan    USA
+Make E        Wagon    USA
+Make E        Sports   USA
+Make E        SUV      USA
+Make E        Sedan    USA
+Make E        Sedan    USA
+Make E        Sedan    USA
+Make E        Sedan    USA
+Make E        Sedan    USA
+Make E        SUV      USA
+Make F        Truck    USA
+Make F        Sedan    USA
+Make F        Sedan    USA
+Make F        Sedan    USA
+Make F        SUV      USA
+Make F        Truck    USA
+Make F        Sedan    USA
+Make F        Sedan    USA
+Make F        Wagon    USA
+Make F        Sports   USA
+Make F        Sedan    USA

@@ -1,0 +1,88 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* arithmetic */
+4          Data arithmetic_Operators;
+5          input @1 n1 5. @6 n2 4.;
+6          add = n1+n2;
+7          sub = n1-n2;
+8          mul = n1*n2;
+9          div = n1/n2;
+10         datalines;
+13         ;
+14         run;
+NOTE: DATA WORK.ARITHMETIC_OPERATORS
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.ARITHMETIC_OPERATORS has 2 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15
+16
+17         /* logical operator */
+18
+19         Data logical;
+20         input @1 n1 5. @6 n2 4.;
+21         not = ~(n2>n1);
+22         and = (n2<n1 & n1>n2);
+23         or = (n2>n1 | n2>n1);
+24         datalines;
+27         ;
+28         run;
+NOTE: DATA WORK.LOGICAL
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.LOGICAL has 2 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29
+30         /* Comparasion Operator */
+31
+32         Data comparasion;
+33         input @1 n1 5. @6 n2 4.;
+34         equal = (n2=12345);
+35         notequale = (n1^=n2);
+36         lessthan = (n2<n1);
+37         greatereq = (n2>=n1);
+38         lessequ = (n2<=n1);
+39         datalines;
+42         ;
+43         run;
+NOTE: DATA WORK.COMPARASION
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.COMPARASION has 2 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+44
+45         /* min max */
+46
+47         Data min_max;
+48         input @1 n1 5. @6 n2 4.;
+49         mn = min(n1,n2);
+50         ma = max(n1,n2);
+51         datalines;
+54         ;
+55         run;
+NOTE: DATA WORK.MIN_MAX
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.MIN_MAX has 2 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+56
+57
+58
+59
+60
+61
+62
+63
