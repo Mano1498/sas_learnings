@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T10:08:27.120313Z",
+  "_captured_run_id": "r_b84917a0cd8b407584061869a5415b6c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ARITHMETIC_OPERATORS has 2 observations and 6 variables.",
+    "NOTE: The data set WORK.LOGICAL has 2 observations and 5 variables.",
+    "NOTE: The data set WORK.COMPARASION has 2 observations and 7 variables.",
+    "NOTE: The data set WORK.MIN_MAX has 2 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

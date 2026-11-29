@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T10:08:31.527351Z",
+  "_captured_run_id": "r_2fa826de30d04dfd8fbe1ed4730797ac",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DO has 1 observations and 2 variables.",
+    "NOTE: The data set WORK.DW has 1 observations and 2 variables.",
+    "NOTE: The data set WORK.DU has 1 observations and 2 variables.",
+    "NOTE: PROC PRINT data=WORK.DU"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

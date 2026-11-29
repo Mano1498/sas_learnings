@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T10:08:30.414997Z",
+  "_captured_run_id": "r_09ebe3df96204991b192bbddb3226c2c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.NAME has 2 observations and 3 variables.",
+    "NOTE: PROC PRINT data=WORK.NAME",
+    "NOTE: PROC PRINT completed: 2 observations printed, 3 variables",
+    "NOTE: The data set WORK.COLUMN has 2 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

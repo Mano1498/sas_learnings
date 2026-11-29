@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sas_sql",
+  "source_file": "SAS SQL.sas",
+  "source_blob_sha": "c670c61f76145a9719aef2b7ed27465d6e12b984",
+  "source_commit": "876c11b2646d060a46b67864876a3d13e570682b",
+  "notes": "Copy of the script unmodified; inline datalines, no external data; autoexec only caps obs."
+}

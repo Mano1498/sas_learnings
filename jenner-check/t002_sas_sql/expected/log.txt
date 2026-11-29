@@ -1,0 +1,84 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data stu;
+4          input id name $ mlat domain $;
+5          datalines;
+8          ;
+9          run;
+NOTE: DATA WORK.STU
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.STU has 2 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+10
+11         proc sql;
+12         create table student as
+13         select * from stu;
+14         quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.STUDENT created.
+NOTE: PROC SQL statement used.
+15         proc print data = student;
+16         run;
+NOTE: PROC PRINT data=WORK.STUDENT
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+17
+18         proc sql;
+19         select id,mlat from student;
+20         quit;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+21
+22         proc sql;
+23         select Make,Type,Origin from sashelp.cars;
+24         quit;
+NOTE: PROC SQL 
+
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+NOTE: PROC SQL statement used.
+25
+26         proc sql;
+27         select make,model,MSRP from sashelp.cars
+28         where make='BMW';
+29         quit;
+NOTE: PROC SQL 
+
+NOTE: No rows were selected.
+NOTE: PROC SQL statement used.
+30
+31         proc sql;
+32         update student
+33         set mlat=mlat*0.5;
+34         quit;
+NOTE: PROC SQL 
+
+NOTE: 2 row(s) updated in student.
+NOTE: PROC SQL statement used.
+35
+36
+37         proc sql;
+38         create table aspirants as
+39         select
+40         id as aspirants_id,
+41         name as aspirants_name,
+42         mlat*0.5 as mlat_score
+43         from student;
+44         quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.ASPIRANTS created.
+NOTE: PROC SQL statement used.
+45
+46
+47
+48
+49
+50
+51

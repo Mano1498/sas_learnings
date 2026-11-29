@@ -1,0 +1,173 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* datastep*/
+4          Data students;
+5          input id name $ course $ marks;
+6          label id = 'Candidate id' name = 'Aspirants name';
+7          datalines;
+12         ;
+13         run;
+NOTE: DATA WORK.STUDENTS
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: The data set WORK.STUDENTS has 4 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+14
+15         /* procstep*/
+16         proc means;
+17         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+18
+19         /* outputstep */
+20         proc print data = students;
+21         where marks>80;
+22         run;
+NOTE: PROC PRINT data=WORK.STUDENTS
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+23
+24         /* string operations*/
+25         Data string_op;
+26         length s1 $ 7 s2 $ 7;
+27         s1 = 'welcome';
+28         s2 = 'welcome';
+29         sc = s1||s2;
+30         /* 4 - starting position , 2 - length of string */
+31         subs1 = substrn(s1,4,2);
+32         subs2 = substrn(sc,4);
+33         run;
+NOTE: DATA WORK.STRING_OP
+
+
+NOTE: The data set WORK.STRING_OP has 1 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+34
+35
+36         /* trimming */
+37         Data stu;
+38         length str1 $6;
+39         str1 = ' Mano ';
+40         ls1 = lengthc(str1);
+41         lst1 = lengthc(trimn(str1));
+42         run;
+NOTE: DATA WORK.STU
+
+
+NOTE: The data set WORK.STU has 1 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+43
+44
+45         /* arrays with numbers*/
+46         Data arr;
+47         input a1 a2 a3;
+48         array num(3) a1-a3;
+49         mean = mean(of num(*));
+50         datalines;
+53         ;
+54         run;
+NOTE: DATA WORK.ARR
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.ARR has 2 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+55
+56         /* array with string */
+57
+58         Data arrs;
+59         input b1 $ b2 $ b3 $;
+60         array st(3) $ b1-b3;
+61         if 'Mano' in st then avaliable = 'yes'; else avaliable = 'no';
+62         datalines;
+65         ;
+66         run;
+NOTE: DATA WORK.ARRS
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.ARRS has 2 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+67
+68
+69         /* input format */
+70         Data formating;
+71         input x 6;
+72         /* format x 6.3; */
+73         datalines;
+76         ;
+77         run;
+NOTE: DATA WORK.FORMATING
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.FORMATING has 2 observations and 1 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131

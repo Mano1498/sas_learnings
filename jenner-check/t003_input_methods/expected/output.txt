@@ -1,0 +1,23 @@
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     1
+
+                                               Obs    id    name    marks
+
+                                                1      1    mano      40
+                                                2      2    jaya      80
+
+
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     2
+
+                                              Obs     id    name    marks
+
+                                               1     123    Mano      40
+                                               2     345    Renu      80
+
+
+                                                   The Jenner System               10:08 Sunday, November 29, 2026     3
+
+                                                Obs    id    name    dep
+
+                                                 1     12    Mano    DA
+                                                 2     23    Renu    SDE
+
